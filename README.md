@@ -21,27 +21,28 @@ An automated snapshot of the 10 most-starred repositories created during the las
 
 GitHub's Search API does not provide a weekly star-increment metric. This project uses a transparent approximation: **repositories created in the last 7 days, ranked by their current star count**. Every run rewrites this homepage and preserves a dated archive.
 
-**Last updated:** 2026-11-23 16:54 (北京时间), automatically generated.
+**Last updated:** 2026-11-30 17:44 (北京时间), automatically generated.
 
 <a id="本周榜单"></a>
-## 2. 本周榜单(2026-W48)
+## 2. 本周榜单(2026-W49)
 
 | 排名 | 项目 | 简介 | 语言 | ⭐ Star |
 | --- | --- | --- | --- | --- |
-| 1 | [ItsNotRexed/Leonida](https://github.com/ItsNotRexed/Leonida) | Leonida Is A Native PC Recompilation Of The Xbox Version Of Grand Theft Auto 6 | Python | 17654 |
-| 2 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | Rewrite your whole app in Rust, one piece at a time, checked against the original's recorded behavior at every step. CLIs, HTTP servers and libraries in TypeScript, Python, C, Go, Ruby and Java. | Rust | 8283 |
-| 3 | [bookwjitchieni1986/blender-ai-mcp-addon](https://github.com/bookwjitchieni1986/blender-ai-mcp-addon) | AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration. | - | 2757 |
-| 4 | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Don't rewrite it in Rust. Rewrite the 5% that's slow: profile Python, Node or Ruby apps, port the hot functions with your coding agent, prove they behave the same. | Rust | 2437 |
-| 5 | [iamajmeena/neonclipping](https://github.com/iamajmeena/neonclipping) | Paste a link, get captioned 9:16 clips in ~2 min. Free, local, open-source clipping engine (audio-first, YouTube captions, local LLM). | Python | 2199 |
-| 6 | [sybil-solutions/inference-optimisation-skill](https://github.com/sybil-solutions/inference-optimisation-skill) | Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization | Python | 2014 |
-| 7 | [omonkeyz/xbox-emulator](https://github.com/omonkeyz/xbox-emulator) | Progress notes for running Xbox Series X\|S builds on PC (TomBox + rage9) | Rust | 1424 |
-| 8 | [R0Y00/Xbox2Windows](https://github.com/R0Y00/Xbox2Windows) | GTA VI static recompilation research for x64 Windows. Source-built EXEs run on Windows, and two translated pixel shaders match reference outputs on hardware and WARP. Full-game startup is unverified. | Python | 1368 |
-| 9 | [Lemxy/WinRust](https://github.com/Lemxy/WinRust) | Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe. | Rust | 1299 |
-| 10 | [chuanqisun/spaceship](https://github.com/chuanqisun/spaceship) | Steer ideas like a space pilot! | HTML | 1056 |
+| 1 | [Marvisak/VIctory](https://github.com/Marvisak/VIctory) | An attempt at running GTA VI on PC | Rust | 14493 |
+| 2 | [trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) | VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included. | Rust | 10027 |
+| 3 | [nexu-io/opengame](https://github.com/nexu-io/opengame) | The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more). | TypeScript | 3907 |
+| 4 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies. | Python | 3887 |
+| 5 | [Reukix/Reloc](https://github.com/Reukix/Reloc) | iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA) | Swift | 3765 |
+| 6 | [ProjectLeonida/mandy](https://github.com/ProjectLeonida/mandy) | A continuation of Leonida, the Xbox > PC port interface for GTA VI | Python | 3625 |
+| 7 | [fxceless/victory-fork](https://github.com/fxceless/victory-fork) | Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files. | Rust | 3397 |
+| 8 | [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. | Python | 2639 |
+| 9 | [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code | JavaScript | 2567 |
+| 10 | [Leaf82770/windows-mica-backdrop-customizer](https://github.com/Leaf82770/windows-mica-backdrop-customizer) | Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications. | C# | 1902 |
 
 <a id="历史榜单"></a>
 ## 3. 历史榜单
 
+- [2026-W49](archives/2026-W49.md)
 - [2026-W48](archives/2026-W48.md)
 - [2026-W47](archives/2026-W47.md)
 - [2026-W32](archives/2026-W32.md)
