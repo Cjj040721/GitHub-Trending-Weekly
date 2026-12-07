@@ -21,27 +21,28 @@ An automated snapshot of the 10 most-starred repositories created during the las
 
 GitHub's Search API does not provide a weekly star-increment metric. This project uses a transparent approximation: **repositories created in the last 7 days, ranked by their current star count**. Every run rewrites this homepage and preserves a dated archive.
 
-**Last updated:** 2026-11-30 17:44 (北京时间), automatically generated.
+**Last updated:** 2026-12-07 17:42 (北京时间), automatically generated.
 
 <a id="本周榜单"></a>
-## 2. 本周榜单(2026-W49)
+## 2. 本周榜单(2026-W50)
 
 | 排名 | 项目 | 简介 | 语言 | ⭐ Star |
 | --- | --- | --- | --- | --- |
-| 1 | [Marvisak/VIctory](https://github.com/Marvisak/VIctory) | An attempt at running GTA VI on PC | Rust | 14493 |
-| 2 | [trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) | VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included. | Rust | 10027 |
-| 3 | [nexu-io/opengame](https://github.com/nexu-io/opengame) | The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more). | TypeScript | 3907 |
-| 4 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies. | Python | 3887 |
-| 5 | [Reukix/Reloc](https://github.com/Reukix/Reloc) | iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA) | Swift | 3765 |
-| 6 | [ProjectLeonida/mandy](https://github.com/ProjectLeonida/mandy) | A continuation of Leonida, the Xbox > PC port interface for GTA VI | Python | 3625 |
-| 7 | [fxceless/victory-fork](https://github.com/fxceless/victory-fork) | Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files. | Rust | 3397 |
-| 8 | [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. | Python | 2639 |
-| 9 | [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code | JavaScript | 2567 |
-| 10 | [Leaf82770/windows-mica-backdrop-customizer](https://github.com/Leaf82770/windows-mica-backdrop-customizer) | Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications. | C# | 1902 |
+| 1 | [wrong-nebula/forma](https://github.com/wrong-nebula/forma) | A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server | Rust | 11900 |
+| 2 | [larpcity/larp](https://github.com/larpcity/larp) | larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets. | HLSL | 7211 |
+| 3 | [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) | Run macOS applications on your Windows desktop, with a background runtime and integrated app windows. | C++ | 4705 |
+| 4 | [openai/mcpfs](https://github.com/openai/mcpfs) | MCP Filesystem Tools | Rust | 2759 |
+| 5 | [ibelick/skills](https://github.com/ibelick/skills) | Making things with agents. | Markdown | 2130 |
+| 6 | [luka0x12/Lyra](https://github.com/luka0x12/Lyra) | A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline. | Python | 1756 |
+| 7 | [okimesem1983/blender-ai-mcp-addon](https://github.com/okimesem1983/blender-ai-mcp-addon) | AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration. | - | 1581 |
+| 8 | [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | Game-Anything: Play Games. Learn Anything | JavaScript | 1415 |
+| 9 | [Futureppo/fuck_baidunetdisk](https://github.com/Futureppo/fuck_baidunetdisk) | 去你妈的限速，百度网盘不限速下载！ | Go | 1334 |
+| 10 | [paipiange/uncensored-nsfw-ai-zh](https://github.com/paipiange/uncensored-nsfw-ai-zh) | 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+） | HTML | 1323 |
 
 <a id="历史榜单"></a>
 ## 3. 历史榜单
 
+- [2026-W50](archives/2026-W50.md)
 - [2026-W49](archives/2026-W49.md)
 - [2026-W48](archives/2026-W48.md)
 - [2026-W47](archives/2026-W47.md)
