@@ -21,27 +21,28 @@ An automated snapshot of the 10 most-starred repositories created during the las
 
 GitHub's Search API does not provide a weekly star-increment metric. This project uses a transparent approximation: **repositories created in the last 7 days, ranked by their current star count**. Every run rewrites this homepage and preserves a dated archive.
 
-**Last updated:** 2026-12-07 17:42 (北京时间), automatically generated.
+**Last updated:** 2026-12-14 23:31 (北京时间), automatically generated.
 
 <a id="本周榜单"></a>
-## 2. 本周榜单(2026-W50)
+## 2. 本周榜单(2026-W51)
 
 | 排名 | 项目 | 简介 | 语言 | ⭐ Star |
 | --- | --- | --- | --- | --- |
-| 1 | [wrong-nebula/forma](https://github.com/wrong-nebula/forma) | A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server | Rust | 11900 |
-| 2 | [larpcity/larp](https://github.com/larpcity/larp) | larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets. | HLSL | 7211 |
-| 3 | [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) | Run macOS applications on your Windows desktop, with a background runtime and integrated app windows. | C++ | 4705 |
-| 4 | [openai/mcpfs](https://github.com/openai/mcpfs) | MCP Filesystem Tools | Rust | 2759 |
-| 5 | [ibelick/skills](https://github.com/ibelick/skills) | Making things with agents. | Markdown | 2130 |
-| 6 | [luka0x12/Lyra](https://github.com/luka0x12/Lyra) | A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline. | Python | 1756 |
-| 7 | [okimesem1983/blender-ai-mcp-addon](https://github.com/okimesem1983/blender-ai-mcp-addon) | AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration. | - | 1581 |
-| 8 | [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | Game-Anything: Play Games. Learn Anything | JavaScript | 1415 |
-| 9 | [Futureppo/fuck_baidunetdisk](https://github.com/Futureppo/fuck_baidunetdisk) | 去你妈的限速，百度网盘不限速下载！ | Go | 1334 |
-| 10 | [paipiange/uncensored-nsfw-ai-zh](https://github.com/paipiange/uncensored-nsfw-ai-zh) | 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+） | HTML | 1323 |
+| 1 | [tiann/iDroid](https://github.com/tiann/iDroid) | Open an app. You're in iOS. | C++ | 12661 |
+| 2 | [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private. | Python | 6568 |
+| 3 | [RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading) | Curated list of awesome Claude trading resources. | Python | 4553 |
+| 4 | [51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math) | The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included. | Python | 3873 |
+| 5 | [anshpay/simbox](https://github.com/anshpay/simbox) | Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM. | Python | 3295 |
+| 6 | [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio) | LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台 | TypeScript | 3246 |
+| 7 | [QwenLM/Qwen-SVG](https://github.com/QwenLM/Qwen-SVG) | 暂无简介 | - | 3207 |
+| 8 | [sai2fast/zword](https://github.com/sai2fast/zword) | The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes. | Rust | 2933 |
+| 9 | [RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis) | Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month. | Python | 2809 |
+| 10 | [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) | ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++. | Python | 2303 |
 
 <a id="历史榜单"></a>
 ## 3. 历史榜单
 
+- [2026-W51](archives/2026-W51.md)
 - [2026-W50](archives/2026-W50.md)
 - [2026-W49](archives/2026-W49.md)
 - [2026-W48](archives/2026-W48.md)
