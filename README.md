@@ -21,27 +21,28 @@ An automated snapshot of the 10 most-starred repositories created during the las
 
 GitHub's Search API does not provide a weekly star-increment metric. This project uses a transparent approximation: **repositories created in the last 7 days, ranked by their current star count**. Every run rewrites this homepage and preserves a dated archive.
 
-**Last updated:** 2026-12-14 23:31 (北京时间), automatically generated.
+**Last updated:** 2026-12-21 15:06 (北京时间), automatically generated.
 
 <a id="本周榜单"></a>
-## 2. 本周榜单(2026-W51)
+## 2. 本周榜单(2026-W52)
 
 | 排名 | 项目 | 简介 | 语言 | ⭐ Star |
 | --- | --- | --- | --- | --- |
-| 1 | [tiann/iDroid](https://github.com/tiann/iDroid) | Open an app. You're in iOS. | C++ | 12661 |
-| 2 | [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private. | Python | 6568 |
-| 3 | [RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading) | Curated list of awesome Claude trading resources. | Python | 4553 |
-| 4 | [51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math) | The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included. | Python | 3873 |
-| 5 | [anshpay/simbox](https://github.com/anshpay/simbox) | Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM. | Python | 3295 |
-| 6 | [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio) | LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台 | TypeScript | 3246 |
-| 7 | [QwenLM/Qwen-SVG](https://github.com/QwenLM/Qwen-SVG) | 暂无简介 | - | 3207 |
-| 8 | [sai2fast/zword](https://github.com/sai2fast/zword) | The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes. | Rust | 2933 |
-| 9 | [RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis) | Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month. | Python | 2809 |
-| 10 | [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) | ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++. | Python | 2303 |
+| 1 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. | Python | 36899 |
+| 2 | [anthropics/rattle](https://github.com/anthropics/rattle) | 暂无简介 | Rust | 26995 |
+| 3 | [the-shop/mitnc](https://github.com/the-shop/mitnc) | MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC | - | 15546 |
+| 4 | [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) | LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner. | C | 8159 |
+| 5 | [saadkamal/opensky](https://github.com/saadkamal/opensky) | The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper. | JavaScript | 6744 |
+| 6 | [azakhary/humanoit](https://github.com/azakhary/humanoit) | Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation. | JavaScript | 5672 |
+| 7 | [lymvista/DeskDive](https://github.com/lymvista/DeskDive) | Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP. | Rust | 4647 |
+| 8 | [Bndrwe/bob](https://github.com/Bndrwe/bob) | 3D modeling, lighting and path tracing for AI agents. One 1.15 MB file, no dependencies. | Python | 2539 |
+| 9 | [SirilLM/siri-llm](https://github.com/SirilLM/siri-llm) | Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型 | JavaScript | 2426 |
+| 10 | [emberian/swarmholler](https://github.com/emberian/swarmholler) | Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI. | Python | 2115 |
 
 <a id="历史榜单"></a>
 ## 3. 历史榜单
 
+- [2026-W52](archives/2026-W52.md)
 - [2026-W51](archives/2026-W51.md)
 - [2026-W50](archives/2026-W50.md)
 - [2026-W49](archives/2026-W49.md)
